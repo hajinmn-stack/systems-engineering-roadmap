@@ -53,3 +53,15 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Generated study artifacts
+/week01/day01/hello
+/week01/day01/hello.i
+/week01/day01/hello.s
+/week01/day02/mini-cat
+/week01/day02/big.txt
+/week01/day02/result.txt
+
+# Build directories
+build/
+*.log
